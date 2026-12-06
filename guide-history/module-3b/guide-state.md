@@ -1,6 +1,6 @@
 # Module 3b: State
 
-**Current stage:** Finish (ready to commit)
+**Current stage:** Complete
 
 **Stages completed:**
 - Start
@@ -8,5 +8,6 @@
 - Execution Plan
 - Code Generation Plan
 - Code and Test Run
+- Finish
 
-**Next:** Commit when student approves
+**Module complete.** Committed as: "Module 3b: the guard and the agent"
