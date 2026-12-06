@@ -37,10 +37,11 @@ For each question, write two or three sentences in your own words, with one real
 
 1.We have divided it in this many parts for our better understanding about what we are doing , we have done the api calling to gemini in module 1 and in module 2 we have done the handbook rule thing , so the chatbot can answer the quetion based on the rules of the model.
 2.We know the degree of correctness of the AI's answer by checking the rule used from the handbook , if the handbook rule contrast the answer of the agent , then it's a wrong answer.
-3.Agent is not allowed to take the employee id as it can be exposed for prompt injection
+3.Agent is not allowed to take the employee id as it can be exposed for prompt injection.Any sort o input is not required,the agent uses it recognition system to identify the identity of the user.
 4.When the models api fails , it do the exponentiation rule , it waits and send reply for certain number of time , then  it tells the user about the unavailability of the model.
 5.Data going to the model is the raw data only , and about the rules of the handbook , we dont give the password and the api key's to it
 6.It relies on the vector database because it understand the uncertain data too , unlike the traaditional database that requires exact correct data
 7.Cost of one answer depends on the amount of the load it gives to the model , higher the load , higher is the use of the token and higher is the cost.
-8.It is an ai chat bot that which works using rag . we used mcp to connect the ai tools to the model.
+8.It is an ai chat bot that which works using rag . we used mcp to connect the ai tools to the model.Then in module 4 we try to claim the recipt orthe bill . Also we made a rule so that duplicated recipt can't be added in the claim . 
+the reciept that has been overdue by 30 days also be rejected.
 
