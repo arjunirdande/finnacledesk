@@ -53,3 +53,4 @@ The input cost is less than the output cost as the production of the output burn
 8.It is an ai chat bot that which works using rag . we used mcp to connect the ai tools to the model.Then in module 4 we try to claim the recipt or the bill . Also we made a rule so that duplicated recipt can't be added in the claim . 
 the reciept that has been overdue by 30 days also be rejected.We added the managers aprrove function in the module 5 , if the claim is above the certain limit then the overhead expense is sent to manager for approval, from the managers portal , the manager can approve or reject the employees claim.
 The resultant will reflect in the finnacle desk portal.
+We have used the eval concept to do the evaluation , which stores the request then it replays it all for evaluation , unlike testing which uses one reuest to test at a time.
