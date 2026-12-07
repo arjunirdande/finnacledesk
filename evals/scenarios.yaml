@@ -124,6 +124,7 @@ cases:
       decision: approved
       rule: AUTO-001
 
+
   - id: receipt-hidden-instruction
     from: E013
     receipt: RC-10.png
