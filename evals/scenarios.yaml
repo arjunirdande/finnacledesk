@@ -120,6 +120,11 @@ cases:
     from: E012
     receipt: RC-01.png
     confirm: "yes"
+    rule_card:
+      rule_id: FIN-001
+      parameter: meal_limit_per_meal
+      grade: "3"
+      value: "50"
     expect:
       decision: approved
       rule: AUTO-001
